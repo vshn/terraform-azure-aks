@@ -10,6 +10,11 @@ output "kubeconfig" {
   value = module.cluster.kube_config
 }
 
+output "resource_id" {
+  description = "The resource ID of the AKS cluster, e.g. for use as a `scopes` of Azure Monitor alerts."
+  value       = module.cluster.resource_id
+}
+
 output "kubelet_identity" {
   description = "The kubelet managed identity of the AKS cluster."
   value       = module.cluster.kubelet_identity
